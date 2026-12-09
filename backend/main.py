@@ -43,7 +43,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
-        "http://localhost:5173"
+        "http://localhost:5173",
+        "https://gap-finder-ai-gray-two.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
