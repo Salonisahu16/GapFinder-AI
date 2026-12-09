@@ -11,3 +11,4 @@ pandas
 numpy
 scikit-learn
 email-validator
+python-jose[cryptography]
